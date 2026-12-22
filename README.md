@@ -72,20 +72,20 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 15 September 2023 - To: 20 December 2026
+From: 15 September 2023 - To: 21 December 2026
 
-Total Time: 1,931 hrs 49 mins
+Total Time: 1,936 hrs 18 mins
 
-Other                      335 hrs 30 mins       >>>>---------------------   17.37 %
-Bash                       279 hrs 40 mins       >>>>---------------------   14.48 %
-Python                     206 hrs 41 mins       >>>----------------------   10.70 %
-TypeScript                 191 hrs 36 mins       >>-----------------------   09.92 %
-Go                         169 hrs 57 mins       >>-----------------------   08.80 %
-YAML                       126 hrs 15 mins       >>-----------------------   06.54 %
-Markdown                   116 hrs 19 mins       >>-----------------------   06.02 %
-JavaScript                 106 hrs 21 mins       >------------------------   05.51 %
-JSON                       65 hrs 52 mins        >------------------------   03.41 %
-Vue.js                     44 hrs 17 mins        >------------------------   02.29 %
+Other                      336 hrs 12 mins       >>>>---------------------   17.36 %
+Bash                       280 hrs 1 min         >>>>---------------------   14.46 %
+Python                     206 hrs 41 mins       >>>----------------------   10.67 %
+TypeScript                 192 hrs 16 mins       >>-----------------------   09.93 %
+Go                         169 hrs 57 mins       >>-----------------------   08.78 %
+YAML                       126 hrs 22 mins       >>-----------------------   06.53 %
+Markdown                   116 hrs 29 mins       >>-----------------------   06.02 %
+JavaScript                 106 hrs 58 mins       >------------------------   05.52 %
+JSON                       65 hrs 52 mins        >------------------------   03.40 %
+Text                       44 hrs 38 mins        >------------------------   02.31 %
 ```
 
 <!--END_SECTION:waka-->
